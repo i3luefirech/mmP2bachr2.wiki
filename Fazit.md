@@ -9,6 +9,7 @@ Evtl. würde es hier Sinn machen auf ein Framework wie Qt zurückzugreifen, aber
 ## Gewählter Lösungsansatz
 TODO
 
+## Aussicht - Bachelorarbeit
 Auf Aussicht auf die Bachelorarbeit für die Multimaus/Multimouse bin ich sehr optimistisch.
 Vom tehcnischen Standpunkt her, wie auch von meinen Möglichkeiten, sollte sich dieses Projekt gut umsetzten lassen.
 Ich mache mir ein wenig Sorgen, das ganze Projekt gleich für alle OSs zu realisieren. Evtl würde sich eine erste saubere Implementaion nur für Windows oder Linuxclients besser eignen um nicht den Rahmen der Arbeit zu sprengen.

@@ -3,7 +3,7 @@ Multimouse - Proof of Concept - Projekt 2 - BFH - bachr2
 
 Student: Bachmann Rico - bachr2
 
-Betreuer: Andreas Danuser - TODO kürzel
+Betreuer: Andreas Danuser - dsa2
 
 ## Einführung & Zusammenfassung
 Sie kennen das Problem. Man sitzt direkt nebeneinander, alle Personen an Ihrem Laptop.

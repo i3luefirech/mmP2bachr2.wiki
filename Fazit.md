@@ -3,6 +3,10 @@ Die Suche nach Informationen zu globalen Mousevents hat sich als extrem schwieri
 Ausser Windows, welches den LowLevel-Zugriff zu den Mausevents über einen ziemlich einfach Hook erlaubt, muss bei den anderer Systemen direkt via InputDevice File gearbeitet werden. Dadurch wurde das Coden aufwändiger als erwartet.
 Evtl. würde es hier Sinn machen auf ein Framework wie Qt zurückzugreifen, aber auch hier müsste Abgeklärt werden, ob dies wirklich auf allen Systemen globale Mausevents erlaubt, ohne Fenster.
 
-TODO
+TODO more
+
+Auf Aussicht auf die Bachelorarbeit für die Multimaus/Multimouse bin ich sehr optimistisch.
+Vom tehcnischen Standpunkt her, wie auch von meinen Möglichkeiten, sollte sich dieses Projekt gut umsetzten lassen.
+Ich mache mir ein wenig Sorgen, das ganze Projekt gleich für alle OSs zu realisieren. Evtl würde sich eine erste saubere Implementaion nur für Windows oder Linuxclients besser eignen um nicht den Rahmen der Arbeit zu sprengen.
 
 [zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)

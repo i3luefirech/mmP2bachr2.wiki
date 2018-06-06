@@ -1,4 +1,7 @@
 # Fazit
+## Allgemein
+Das Projekt hat sehr gut gestartet. Ich konnte viele schnelle Erfolge verzeichnen. Einfache Mousclicks simulieren, oder das Auslesen eines auf die SW bezogenen Maushandlers klappten nahezu auf Anhieb. Leider habe ich durch diese Anfangseuphorie den restlichen Aufwand etwas unterschätzt und bin zum Schluss noch in Zeitnot geraten. Für ein nächstes mal habe ich gelernt, dass auch nach einem guten Start nicht einfach knapper geplant werden darf!
+
 ## Informationen
 Die Suche nach Informationen zu globalen Mousevents hat sich als extrem schwierig herausgestellt. Dies könnte daran liegen, dass mit globalen Mausevents und Keyevents sehr einfach das ganze Verhalten des Benutzers aufgezeichnet werden kann, hier ist zu erwähnen das in diesem PoC-Projekt keine Daten gespeichert werden.
 

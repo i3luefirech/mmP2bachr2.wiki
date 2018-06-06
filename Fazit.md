@@ -7,11 +7,13 @@ Ausser Windows, welches den LowLevel-Zugriff zu den Mausevents über einen zieml
 Evtl. würde es hier Sinn machen auf ein Framework wie Qt zurückzugreifen, aber auch hier müsste Abgeklärt werden, ob dies wirklich auf allen Systemen globale Mausevents erlaubt, ohne Fenster.
 
 ## Gewählter Lösungsansatz
-TODO
+Ich würde wohl schon wieder einiges anders gestallten am Aufbau dieser SW.
+Es wäre sicher ine optimalere Abtrennung von OS spezifischem Code und von reusable Code machbar.
+Bei einem nächsten solchen PRojekt würde ich jetzt auch von beginn an sauber mit Klassen arbeiten. Der "quick and dirty" Code in meinem Lokalen repository war zwar praktisch für schnelles "Try and Error", doch leider hat es mich am Schluss nochmals extrem viel Zeit gekostet, denn Code in suabere Klassen zu porten.
 
 ## Aussicht - Bachelorarbeit
 Auf Aussicht auf die Bachelorarbeit für die Multimaus/Multimouse bin ich sehr optimistisch.
-Vom tehcnischen Standpunkt her, wie auch von meinen Möglichkeiten, sollte sich dieses Projekt gut umsetzten lassen.
+Vom tehcnischen Standpunkt her, wie auch von meinen Möglichkeiten, sollte sich dieses Projekt gut umsetzten lassen (Ausser einigen Workarounds beim Maus "verstecken"). Ich glaube es würde Sinn machen beim Maus "verstecken" die Variante zu wählen in welcher der original Cursor am unteren rechten Bildschirmrand versteckt wird, bis er eine Aktion ättigen muss.
 Ich mache mir ein wenig Sorgen, das ganze Projekt gleich für alle OSs zu realisieren. Evtl würde sich eine erste saubere Implementaion nur für Windows oder Linuxclients besser eignen um nicht den Rahmen der Arbeit zu sprengen.
 
 [zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)

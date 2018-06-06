@@ -5,6 +5,12 @@ Student: Bachmann Rico - bachr2
 
 Betreuer: Andreas Danuser - dsa2
 
+## Inhaltsverzeichnis
+- [Aufgabenstellung](https://github.com/i3luefirech/mmP2bachr2/wiki/Aufgabenstellung)
+- [Problemanalyse](https://github.com/i3luefirech/mmP2bachr2/wiki/Problemanalyse)
+- [Lösungsansatz](https://github.com/i3luefirech/mmP2bachr2/wiki/L%C3%B6sungsansatz)
+- [Fazit](https://github.com/i3luefirech/mmP2bachr2/wiki/Fazit)
+
 ## Einführung & Zusammenfassung
 Sie kennen das Problem. Man sitzt direkt nebeneinander, alle Personen an Ihrem Laptop.
 Dann will man seinem Laptopnachbar nur schnell zeigen wie etwas funktioniert.

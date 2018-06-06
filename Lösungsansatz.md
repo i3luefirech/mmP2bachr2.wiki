@@ -30,13 +30,13 @@ Beispiel:
 Die Mausfunktionen liesen sich auch mehr oder weniger "straight forward" implementieren.
 Es kamen drei Techniken zum Einsatz:
 
-- SetCursorPos der Windows API, wurde verwendet um die Maus zu positionieren
+SetCursorPos der Windows API, wurde verwendet um die Maus zu positionieren
 
     void realmouse::setpos(int x, int y) {
         SetCursorPos(x,y);
     }
 
-- SendMessage von der Windows API, wurde verwendet um Clicks zu emulieren
+SendMessage von der Windows API, wurde verwendet um Clicks zu emulieren
 
     void realmouse::doleftclick() {
         POINT pos_cursor;
@@ -47,7 +47,7 @@ Es kamen drei Techniken zum Einsatz:
         SendMessage(hwnd_outra_win,WM_LBUTTONUP,0,MAKELPARAM(pos_cursor.x,pos_cursor.y));
     }
 
-- SendInput von der Windows API, wurde verwendet um das Scrollrad zu emulieren
+SendInput von der Windows API, wurde verwendet um das Scrollrad zu emulieren
 
     void realmouse::doscrolldown() {
         INPUT in;

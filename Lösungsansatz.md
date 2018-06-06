@@ -62,6 +62,24 @@ SendInput von der Windows API, wurde verwendet um das Scrollrad zu emulieren
     }
 
 ### Ausblenden & rendern
+Das ausblenden des globalen MAuszeigers unter Windows stellt sich als viel schwieriger da als erwartet. Laut API lässt sich der Cursor ganz einfach mit folgendem Befehl verstecken:
+
+    ShowCursor(false)
+
+Leider funktioniert dies nur im eigenen Fenster und wenn es den Fokus hat. Online wurde öfter empfohlen es zu Versuchen, indem zuerst dem aktuellen Fenster unter dem Curser die Capion gegeben wird. Aber auch dieser Code führe zu keinem Erfolg!
+
+Das Verstecken des Cursors ist somit nicht ganz einfach zu implementieren. Es gäbe meiner Meinung nach 3 Mögliche Lösungsansätze für die Bachelorarbeit:
+
+- Ein unsichtbares Fenster über den gesamten Bildschirm
+    - Pro: Einfaches Mauscursor handling
+    - Contra: Alle Events müssen richtig an die unterliegenden Fenster weitergegeben werden
+- Denn Cursor im unteren rechten Bildschirmrand verstecken
+    - Pro: Einfache zu implementieren zum Verstecken
+    - Contra: Komplizierteres Handling wenn der Cursor in Aktion tretten muss
+- Denn Cursor nicht verstecken, eine Maus kontrolliert immer den original Cursor
+    - Pro: Einfacheres switchen bei Mausaktionen für den richtigen Cursor
+    - Contra: Komplizierteres Handling wer jetzt wann den Maincursor erhält
+
 ## Linux & OSX
 ### Globale Mausevents
 ### Mausfunktion

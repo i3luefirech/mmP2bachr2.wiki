@@ -4,8 +4,6 @@
 Die Mausevents konnten wie geplant über einen einfachen Hook erledigt werden.
 Dieser Lösungsansatz hat von Anfang an geklappt.
 
-Beispiel:
-
     DWORD CALLBACK Thread(LPVOID pVoid)
     {
         // activate hook
@@ -18,8 +16,6 @@ Beispiel:
     }
 
 Die einzigen Schwierigkeiten welche aufgetaucht sind waren das umziehen des Testcodes aus der main Funktion in eine eigene Klasse. Zum teil mussten statische und globale Helfer-Funktionen eingesetzt werden.
-
-Beispiel:
 
     LRESULT CALLBACK LowLevelMouseProc(int nCode,WPARAM wParam,LPARAM lParam){
         Mainmouse->LowLevelMouse(nCode,wParam,lParam);
@@ -80,8 +76,29 @@ Das Verstecken des Cursors ist somit nicht ganz einfach zu implementieren. Es g�
     - Pro: Einfacheres switchen bei Mausaktionen für den richtigen Cursor
     - Contra: Komplizierteres Handling wer jetzt wann den Maincursor erhält
 
+Für das Rendern eines eingenen Cursors hat die Zeit leider nicht mehr gereicht. Dies sollte aber wirklich keine zu grosse Herausforderung darstellen
+
 ## Linux & OSX
 ### Globale Mausevents
+Leider konnte ich keine praktische Verbreitete API für Linux finden um die Mousevents global abzufangen. Dadurch blieb mir eigentlich nur die Variante eine Stufe tiefer, unter dem Fenstermanager, nach einer Lösung zu Suchen. Hierzu muss direkt auf das Devicefile zugegriffen werden. Dies geschieht über einen normalen Filehandler
+
+    void *Thread(void *pVoid) {
+    
+        if((hook = open(MOUSEFILE, O_RDONLY)) == -1) {
+            std::cout << "can not open mousefile..." <<  std::endl;
+            return -1;
+        }
+    
+        struct thread_data *my_data;
+        my_data = (struct thread_data *) pVoid;
+    
+        Mainmouse->run();
+    
+        close(hook);
+    
+        pthread_exit(nullptr);
+    }
+
 ### Mausfunktion
 ### Ausblenden & rendern
 

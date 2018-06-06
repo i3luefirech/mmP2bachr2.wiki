@@ -6,6 +6,7 @@ Student: Bachmann Rico - bachr2
 Betreuer: Andreas Danuser - dsa2
 
 ## Inhaltsverzeichnis
+- [Einführung & Zusammenfassung](https://github.com/i3luefirech/mmP2bachr2/wiki)
 - [Aufgabenstellung](https://github.com/i3luefirech/mmP2bachr2/wiki/Aufgabenstellung)
 - [Problemanalyse](https://github.com/i3luefirech/mmP2bachr2/wiki/Problemanalyse)
 - [Lösungsansatz](https://github.com/i3luefirech/mmP2bachr2/wiki/L%C3%B6sungsansatz)
@@ -27,6 +28,7 @@ In diesem Projekt wird ein "Proof of Concept" gemacht, ob die nötigen Informati
 Es wird versucht auf allen gängigen Betriebsystemen die globalen Mausevents abzufangen. Dabei wird sich auf wichtige Mausevents beschränkt wie Bewegung, links & Rechtsklick und das Mausrad
 
 ## Inhaltsverzeichnis
+- [Einführung & Zusammenfassung](https://github.com/i3luefirech/mmP2bachr2/wiki)
 - [Aufgabenstellung](https://github.com/i3luefirech/mmP2bachr2/wiki/Aufgabenstellung)
 - [Problemanalyse](https://github.com/i3luefirech/mmP2bachr2/wiki/Problemanalyse)
 - [Lösungsansatz](https://github.com/i3luefirech/mmP2bachr2/wiki/L%C3%B6sungsansatz)

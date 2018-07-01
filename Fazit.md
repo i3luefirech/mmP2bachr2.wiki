@@ -18,5 +18,3 @@ Bei einem nächsten solchen PRojekt würde ich jetzt auch von beginn an sauber m
 Auf Aussicht auf die Bachelorarbeit für die Multimaus/Multimouse bin ich sehr optimistisch.
 Vom tehcnischen Standpunkt her, wie auch von meinen Möglichkeiten, sollte sich dieses Projekt gut umsetzten lassen (Ausser einigen Workarounds beim Maus "verstecken"). Ich glaube es würde Sinn machen beim Maus "verstecken" die Variante zu wählen in welcher der original Cursor am unteren rechten Bildschirmrand versteckt wird, bis er eine Aktion ättigen muss.
 Ich mache mir ein wenig Sorgen, das ganze Projekt gleich für alle OSs zu realisieren. Evtl würde sich eine erste saubere Implementaion nur für Windows oder Linuxclients besser eignen um nicht den Rahmen der Arbeit zu sprengen.
-
-[zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)

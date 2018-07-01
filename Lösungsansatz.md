@@ -114,5 +114,49 @@ Zum setzen des Cursors wird im Moment noch der laufende XWindow Server verwendet
         XFlush(dpy);
     }
 
+Untrer Linux gibt es keinen unterschied zwischen einem Button und dem Scrollrad, scroll up/down werden einfach als gedrückte buttons Übertragen:
+
+    void realmouse::doleftclick() {
+        Display *display = XOpenDisplay(NULL);
+    
+        XEvent event;
+    
+        if(display == NULL)
+        {
+            fprintf(stderr, "Error!!!\n");
+            exit(EXIT_FAILURE);
+        }
+    
+        event.type = ButtonPress;
+        event.xbutton.button = 1;   // left button
+        event.xbutton.same_screen = True;
+    
+        XQueryPointer(display, RootWindow(display, DefaultScreen(display)), &event.xbutton.root,     &event.xbutton.window, &event.xbutton.x_root, &event.xbutton.y_root, &event.xbutton.x, &event.xbutton.y, &event.xbutton.state);
+    
+        event.xbutton.subwindow = event.xbutton.window;
+    
+        while(event.xbutton.subwindow)
+        {
+            event.xbutton.window = event.xbutton.subwindow;
+    
+            XQueryPointer(display, event.xbutton.window, &event.xbutton.root, &event.xbutton.subwindow,     &event.xbutton.x_root, &event.xbutton.y_root, &event.xbutton.x, &event.xbutton.y, &event.xbutton.state);
+        }
+    
+        if(XSendEvent(display, PointerWindow, True, 0xfff, &event) == 0) fprintf(stderr, "Error!!!\n");
+    
+        XFlush(display);
+    
+        usleep(10000);
+    
+        event.type = ButtonRelease;
+        event.xbutton.state = 0x100;
+    
+        if(XSendEvent(display, PointerWindow, True, 0xfff, &event) == 0) fprintf(stderr, "Error!!!\n");
+    
+        XFlush(display);
+    
+        XCloseDisplay(display);
+    }
+
 ### Ausblenden & rendern
 Reichte leider nicht mehr zum Testen in der Projektzeit.

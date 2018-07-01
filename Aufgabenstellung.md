@@ -9,5 +9,3 @@ Es wird versucht herauszufinden ob es technisch möglich ist, die nötigen Infor
 - Erhalte globale Mousevents (z.B. Klicks, Bewegung, Scroll, etc.)
 - Setze richtigen Mauszeiger auf eine bestimmte Positionen und führe eine Mausfunktion aus
 - Ausblenden des richtigen Mauszeigers (evtl. rendern mehrerer Falscher Mauszeiger)
-
-[zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)

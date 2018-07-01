@@ -100,6 +100,21 @@ Leider konnte ich keine praktische Verbreitete API für Linux finden um die Mous
     }
 
 ### Mausfunktion
+
+Zum setzen des Cursors wird im Moment noch der laufende XWindow Server verwendet
+
+    void realmouse::setpos(int x, int y) {
+        Display *dpy;
+        Window root_window;
+    
+        dpy = XOpenDisplay(0);
+        root_window = XRootWindow(dpy, 0);
+        XSelectInput(dpy, root_window, KeyReleaseMask);
+        XWarpPointer(dpy, None, root_window, 0, 0, 0, 0, x, y);
+        XFlush(dpy);
+    }
+
 ### Ausblenden & rendern
+Reichte leider nicht mehr zum Testen in der Projektzeit.
 
 [zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)

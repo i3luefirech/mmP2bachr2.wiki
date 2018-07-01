@@ -128,7 +128,7 @@ Untrer Linux gibt es keinen unterschied zwischen einem Button und dem Scrollrad,
         }
     
         event.type = ButtonPress;
-        event.xbutton.button = 1;   // left button
+        event.xbutton.button = 1;   // left button, 1 = left, 2 = middle, 3 = right, 4 = scroll up, 5 = scroll down
         event.xbutton.same_screen = True;
     
         XQueryPointer(display, RootWindow(display, DefaultScreen(display)), &event.xbutton.root,     &event.xbutton.window, &event.xbutton.x_root, &event.xbutton.y_root, &event.xbutton.x, &event.xbutton.y, &event.xbutton.state);

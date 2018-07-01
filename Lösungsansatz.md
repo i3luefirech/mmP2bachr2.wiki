@@ -116,5 +116,3 @@ Zum setzen des Cursors wird im Moment noch der laufende XWindow Server verwendet
 
 ### Ausblenden & rendern
 Reichte leider nicht mehr zum Testen in der Projektzeit.
-
-[zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)

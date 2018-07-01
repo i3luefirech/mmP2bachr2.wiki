@@ -31,5 +31,3 @@ Der original Mauszeiger muss ausgeblendet werden können. Es wird sich heraustel
 
 ## Rendern mehrerer Mäuse
 Ich kann mir vorstellen, dass dies eine der grössten Herausforderungen wird. Mit meinem Momentanen wissensstand, kann ich noch nicht genauer sagen wo hier die Schwierigkeiten liegen. Falls sich das Problem zum darstellen von mehreren Mauszeigern nicht einfach Lösen lässt, so gibt es immer noch die Möglichkeit, den original Cursor zu "Multiplexen" und ihn schnell zwischen den verschiedenen Positionen hin und her zu switchen. (Dieser Switch Vorgang ist sonst nur Kurzfristig zur ausführung von Aktionen nötig)
-
-[zurück](https://github.com/i3luefirech/mmP2bachr2/wiki)
